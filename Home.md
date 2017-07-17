@@ -9,3 +9,5 @@ Named directory venv36. Set lambdashim directory to use venv36 `pyenv local venv
 Inside lambdashim directory venv36 ran `pip install awscli`
 
 Configured adminuser profile with access ID & secret key. Region eu-west-1 (Ireland). Json. Set as default `export AWS_DEFAULT_PROFILE=adminuser`
+
+Created new function in AWS Lambda using hello-world-python template. Named `hello-world-python`. Handler `lambda_function.lambda_handler`. 
